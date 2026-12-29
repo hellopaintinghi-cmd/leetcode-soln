@@ -15,7 +15,7 @@ public:
         mp[b[index]]--;
         b[index] += val;
         mp[b[index]]++;
-    };
+    }
     
     int count(int tot) {
         int ans = 0;
